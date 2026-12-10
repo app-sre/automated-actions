@@ -1,6 +1,6 @@
 #
 # Base image with defaults for all stages
-FROM registry.access.redhat.com/ubi9/python-314-minimal@sha256:1b2a142df620e09b1edf83d19eed5e0dc394477fdb6461367579b8de06292106 AS base
+FROM registry.access.redhat.com/ubi9/python-314-minimal@sha256:d60c8da550b614a3fa0c0335d2905c21553b0c7adcfb47b0f2256e55fda05dbf AS base
 
 COPY LICENSE /licenses/
 
