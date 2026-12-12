@@ -28,7 +28,7 @@ dev = [
     # Development dependencies
     "mypy==2.4.1",
     "ruff==0.17.6",
-    "types-pyyaml==6.0.12.20261122",
+    "types-pyyaml==6.0.12.20261206",
 ]
 
 [build-system]
