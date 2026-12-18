@@ -5,7 +5,7 @@
 # provided by ubi-minimal's curl-minimal package. Do not slim this image down
 # without replacing that probe mechanism.
 FROM registry.access.redhat.com/ubi10/ubi-minimal@sha256:5d4c239582d5bb9e080ccc7f766330852edd66c3dc43dcb0f7c1d4ab39055b51 AS base
-COPY --from=openpolicyagent/opa:1.23.2-static@sha256:b80fa434c2b3bc6ebe218cb5d49dc4569eaf9fa2c17f49240345c87e63983de3 /opa /opa
+COPY --from=openpolicyagent/opa:1.23.3-static@sha256:897ef5d4b6620fdefbf24cc2bcb82d1fddc66d0f89235f4ca723710b722323a2 /opa /opa
 
 ENV PATH=${PATH}:/ \
     IS_TESTED_FLAG="/tmp/is_tested"
@@ -19,7 +19,7 @@ COPY packages/opa/authz /authz
 # Test image
 #
 FROM base AS test
-COPY --from=ghcr.io/open-policy-agent/regal:0.43.0@sha256:29460f0ec1340d37f6c0c74bcbd88dd232fd8382c7a2337f0684415bd4c46da1 /ko-app/regal /bin/regal
+COPY --from=ghcr.io/open-policy-agent/regal:0.45.0@sha256:9547ecb817630984044c32fa78a84613fbeb0048324c07ea0003086ae0fb17d7 /ko-app/regal /bin/regal
 
 USER 0
 RUN microdnf install -y make
