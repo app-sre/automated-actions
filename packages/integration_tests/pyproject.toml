@@ -15,7 +15,7 @@ dependencies = [
     "pytest==9.2.0",
     "pytest-order==1.5.0",
     "pytest-rerunfailures==16.7",
-    "pyyaml==6.0.4",
+    "pyyaml==6.0.5",
 ]
 
 [project.urls]
@@ -27,8 +27,8 @@ documentation = "https://github.com/app-sre/automated-actions"
 dev = [
     # Development dependencies
     "mypy==2.4.1",
-    "ruff==0.17.6",
-    "types-pyyaml==6.0.12.20261122",
+    "ruff==0.17.7",
+    "types-pyyaml==6.0.12.20261215",
 ]
 
 [build-system]
