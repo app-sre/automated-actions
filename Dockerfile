@@ -1,6 +1,6 @@
 #
 # Base image with defaults for all stages
-FROM registry.access.redhat.com/ubi10/python-314-minimal@sha256:2cbf5dc78289094e982ed9acd10cf1739bc09681816843246d2e04a43a9328e8 AS base
+FROM registry.access.redhat.com/ubi10/python-314-minimal@sha256:a855d75519bd86810b7ae14b12002388e300c14902a9355cac77dacfbd9635b7 AS base
 
 COPY LICENSE /licenses/
 
@@ -29,7 +29,7 @@ USER 1001
 #
 # Builder image
 #
-FROM registry.access.redhat.com/ubi10/python-314-minimal@sha256:2cbf5dc78289094e982ed9acd10cf1739bc09681816843246d2e04a43a9328e8 AS builder
+FROM registry.access.redhat.com/ubi10/python-314-minimal@sha256:a855d75519bd86810b7ae14b12002388e300c14902a9355cac77dacfbd9635b7 AS builder
 COPY --from=ghcr.io/astral-sh/uv:0.13.15@sha256:9e1afff0fa28872489c48436636abdb8b81f1a7cb4ad2052e73cb28b834f0027 /uv /bin/uv
 ENV \
     # use venv from ubi image
