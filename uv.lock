@@ -362,11 +362,11 @@ dev = [
 ]
 
 [package.metadata]
-requires-dist = [{ name = "clientele", extras = ["core"], specifier = "==3.0.0" }]
+requires-dist = [{ name = "clientele", extras = ["core"], specifier = "==4.0.0" }]
 
 [package.metadata.requires-dev]
 dev = [
-    { name = "clientele", extras = ["cli"], specifier = "==3.0.0" },
+    { name = "clientele", extras = ["cli"], specifier = "==4.0.0" },
     { name = "mypy", specifier = "==2.4.1" },
     { name = "pytest", specifier = "==9.2.0" },
     { name = "pytest-cov", specifier = "==7.1.0" },
@@ -634,17 +634,18 @@ wheels = [
 
 [[package]]
 name = "clientele"
-version = "3.0.0"
+version = "4.0.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "httpx2" },
     { name = "pydantic" },
     { name = "pydantic-settings" },
     { name = "stamina" },
+    { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/3e/7f/f2625adc834b57785f4653d0ee3cd26b210d1dd804ec549bb3e78b1255a8/clientele-3.0.0.tar.gz", hash = "sha256:472230aa6bd4ec50c3b5d5d2fd3cbdd08acf398cb266ebe5929d36af0a668e33", size = 1414230, upload-time = "2026-11-09T14:48:36.979Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/96/ee/3167e8a53611ff6697f8d0bd8e822c845d4aeae5a709233014150ed084ca/clientele-4.0.0.tar.gz", hash = "sha256:c53b22959b0669d069b80452f726b70a7aed58c832880792b78e559164f52d77", size = 1566026, upload-time = "2026-12-29T09:45:08.97Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/a9/e8/578fa5e6be909b40eb34693f40556ada0ea9d3949684f0cef638837c797c/clientele-3.0.0-py3-none-any.whl", hash = "sha256:c146bf74bf05eae6e0933b909f0e6fb4f3286627eda76f82915c528b9707a103", size = 82742, upload-time = "2026-11-09T14:48:35.582Z" },
+    { url = "https://files.pythonhosted.org/packages/9d/62/6f4871a7f89afdaf05f604566584bc7446623974c6e32ecfebcb14f8616a/clientele-4.0.0-py3-none-any.whl", hash = "sha256:a0ce7286be94b96ce940ff85f594120b303b04d28053167cc3c6f119fcfca97b", size = 136510, upload-time = "2026-12-29T09:45:07.274Z" },
 ]
 
 [package.optional-dependencies]
